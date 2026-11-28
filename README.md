@@ -294,3 +294,4 @@ See details here: https://blog.kitware.com/static-checks-with-cmake-cdash-iwyu-c
 
 *Note: Due to miscellaneous problems, the following tools currently will not work with NetCoreDbg: clang-analyzer (scan-build), cpplint, cppcheck, and iwyu*.
 
+[View this repository on GitDiagram](https://gitdiagram.com/CodeDriveRepeat/netcoredbg)
